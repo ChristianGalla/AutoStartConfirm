@@ -49,7 +49,7 @@
     <Manifest Include="$(ApplicationManifest)" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="NLog">
-      <Version>6.1.4</Version>
+      <Version>6.2.2</Version>
     </PackageReference>
     <PackageReference Include="NLog.Web.AspNetCore" Version="6.1.4" />
     <PackageReference Include="Octokit">
