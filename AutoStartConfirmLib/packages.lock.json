@@ -10,12 +10,12 @@
       },
       "CommunityToolkit.WinUI.Collections": {
         "type": "Direct",
-        "requested": "[8.2.251219, )",
-        "resolved": "8.2.251219",
-        "contentHash": "AeCraPPkPrFDuye/f6ncbJqqdEjKI0w/2fYTRgq8+aLQvHSwIR9oHXY/ZVKNorW841c608QzO80Nw4KH9Yz9xQ==",
+        "requested": "[8.3.261208, )",
+        "resolved": "8.3.261208",
+        "contentHash": "mtwLRF6jOCXUe2H1FoWq1aJAS7W+4D32RGl93vSApBbU3CtZB/3wNjEfYxSnbaAOKLZPPrguAIDzgeyCpfmhaw==",
         "dependencies": {
-          "CommunityToolkit.WinUI.Helpers": "8.2.251219",
-          "Microsoft.WindowsAppSDK": "1.6.250108002"
+          "CommunityToolkit.WinUI.Helpers": "8.3.261208",
+          "Microsoft.WindowsAppSDK.WinUI": "1.8.260204000"
         }
       },
       "CommunityToolkit.WinUI.Extensions": {
@@ -169,11 +169,11 @@
       },
       "CommunityToolkit.WinUI.Helpers": {
         "type": "Transitive",
-        "resolved": "8.2.251219",
-        "contentHash": "Ksyd6yoItNnZSae3901n04pwM81h34kHPrR+pGYd5OxBAR7NVksFJBi1r2xcJV1Rg/bg+40blHJsZk85KgF/cw==",
+        "resolved": "8.3.261208",
+        "contentHash": "m7f7bhsoT/5k5Nksur+yp6r6zgg2Jj5HK8y1wCDd8ogKyNJsQIl/ZkDvDiWcfOymlJvbt1puNNCpB56toet/Og==",
         "dependencies": {
-          "CommunityToolkit.WinUI.Extensions": "8.2.251219",
-          "Microsoft.WindowsAppSDK": "1.6.250108002"
+          "CommunityToolkit.WinUI.Extensions": "8.3.261208",
+          "Microsoft.WindowsAppSDK.WinUI": "1.8.260204000"
         }
       },
       "H.GeneratedIcons.System.Drawing": {
